@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>Компьютерийн эд анги</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url(body.png);
+        }
+        header {
+            background-image: url(header.jpg);
+            padding: 30px;
+            text-align left;
+            color:white; 
+            background-size:cover;
+            background-position: center;
+
+         }
+        nav {
+            background: black;
+            text-align: center;
+            padding: 20px;;
+        }
+        nav a {
+            color:white;
+            text-decoration: none;
+            margin: 60px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #38bdf8;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .card {
+            background:white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+             background:white;
+        }
+       footer {
+            background: #1f2937;
+            color: white;
+            text-align: right;
+            padding: 15px;
+        }
+        h2 {
+            color: #1e40af;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>💻 Компьютерийн Эд Анги</h1>
+    <p>Компьютерийн үндсэн хэсгүүдийн танилцуулга</p>
+</header>
+
+<nav>
+    <a href="#cpu">CPU</a>
+    <a href="#motherboard">Motherboard</a>
+    <a href="#ram">RAM</a>
+    <a href="#gpu">GPU</a>
+    <a href="#storage">Storage</a>
+    <a href="#monitor">Monitor</a>
+    <a href="#gears">Gears</a>
+</nav>
+
+<section id="cpu">
+    <div class="card">
+        <h2> Процессор (CPU)</h2>
+        <p>Процессор (CPU буюу Central Processing Unit үгний товчлол) бөгөөд компьютерын хамгийн чухал хэсэг гэж хэлж болно. 
+            Заримдаа зүгээр процессор ч гэж нэрлэгддэг CPU нь компьютерын програмыг ажиллуулагч логик машин гэж тодорхойлогддог бөгөөд 
+        компьютерын бүх тооцооллыг гүйцэтгэдэг.</p>
+        <ul>
+            <li>Core, Thread тоо</li>
+            <li>Clock speed (GHz)</li>
+            <li>Intel, AMD зэрэг үйлдвэрлэгчтэй</li>
+        </ul>
+    </div>
+</section>
+
+<section id="motherboard">
+    <div class="card">
+        <h2> Эх хавтан (Motherboard)</h2>
+        <p>Процессор (CPU буюу Central Processing Unit үгний товчлол) бөгөөд компьютерын хамгийн чухал хэсэг гэж хэлж болно.
+            Заримдаа зүгээр процессор ч гэж нэрлэгддэг CPU нь компьютерын програмыг ажиллуулагч логик машин гэж тодорхойлогддог.Бүх эд ангийг хооронд нь холбодог үндсэн хавтан.</p>
+        <ul>
+            <li>Standart ATX motherboard</li>
+            <li>Micro ATX motherboard</li>
+            <li>eXtended ATX motherboard</li>
+        </ul>
+    </div>
+</section>
+
+<section id="ram">
+    <div class="card">
+        <h2>Шуурхай санах ой (Random access memory,RAM)</h2>
+        <p>Санах ой нь персонал компьютерийн микропроцессор өгөгдөлд богино хугацаанд хүрэх, командыг түргэн гүйцэтгэх үүрэг бүхий микросхем юм. Энэ нь персонал компьютерийн хурд, хүчин чадлыг тодорхойлох бас нэгэн чухал үзүүлэлт болдог.
+             Компьютерийг асаахад үйлдлийн системийг санах ойд ачаалдаг.</p>
+        <ul>
+            <li>VRAM,RDRAM,NVRAM,MDRAM,SRAM</li>
+            <li>8GB, 16GB, 32GB</li>
+        </ul>
+    </div>
+</section>
+
+<Section id="gpu">
+    <div class="card">
+        <h2> GPU (Graphics Processing Unit)</h2>
+        <p> График боловсруулах нэгж нь компьютер, утас, тоглоомын консол дээрх дүрслэл, видео, 3D график болон тоглоомын дүрслэлийг хурдан боловсруулж, дэлгэцэнд гаргадаг тусгай чип юм. Олон мянган жижиг цөмүүд (cores) нь ажлыг зэрэгцүүлэн (parallel processing) гүйцэтгэдгээрээ дүрсээс гадна хиймэл оюун ухаан (AI), 
+            машин сургалт (ML) болон өгөгдлийн тооцоололд өргөн ашиглагддаг.</p> 
+        <ul>
+            <li>rtx5090, rtx5060ti, RX6000</li>
+            <li>AMD, NVIDEA, Intel</li>
+        </ul>
+    </div>
+</Section>
+<section id="storage">
+    <div class="card">
+        <h2>SSD (Solid-State Drive)</h2>
+        <p> Хатуу төлөвт хөтөч нь компьютерийн өгөгдөл хадгалах, дамжуулах үүрэгтэй орчин үеийн технологи юм. Хуучин HDD (Hard Disk Drive) буюу эргэдэг дискнээс ялгаатай нь SSD нь хөдөлгөөнт эд ангигүй, 
+            цахилгаан хэлхээ (flash memory chips) ашигладаг тул маш хурдан, найдвартай ажиллагаатай байдаг. </p>
+        <ul>
+            <li>2.5", M.2, mSATA, U.2 </li>
+            <li>128GB-16TB </li>
+        </ul>
+</section>
+<section id="monitor">
+    <div class="card">
+        <h2>Monitor (Дэлгэц)</h2>
+        <p>Тоон дохиогоор дамжин зураг, эх бичгийг түр зуур харуулдаг компьютерын тоноглол юм. 
+            Компьютерын дэлгэц нь нэг бол катод туяаны хоолой, нэг бол шингэн болор дэлгэц гэх мэт нимгэн дэлгэц байдаг.</p>
+            <ul>
+                <li>DELL, BenQ, Acer, Asus </li>
+                <li>60Hz-600Hz</li>
+            </ul>
+    </div>
+</section>
+<section id="gears">
+    <div class="card">
+        <h2>Дагалдах төхөөрөмж</h2>
+            <p>Компьютерын дагалдах төхөөрөмж буюу Peripheral нь компьютерт холбогддог хэрнээ зайлшгүй байх 
+                ёстой биш төхөөрөмжийг хэлнэ.</p>
+                <ul>
+                    <li>Keyboard, Mouse, Headset</li>
+                </ul>
+    </div>
+</section>
+<footer>Мэдээлэл бэлтгэсэн Ү.Түвшинбат 2026он</footer>
+</body>
+</html>
